@@ -4,6 +4,7 @@
     <PackageProjectUrl>https://github.com/Abderrelmsd/Wire</PackageProjectUrl>
     <PackageId>Wire</PackageId>
     <Description>Universal outbound transport (HTTP, gRPC, GraphQL) with retry/backoff, circuit breaking, timeouts, correlation IDs and telemetry hooks.</Description>
+    <PackageTags>dotnet;csharp;http-client;resilience;circuit-breaker;retry;grpc;graphql</PackageTags>
     <RootNamespace>Wire</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
