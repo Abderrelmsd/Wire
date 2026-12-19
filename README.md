@@ -7,7 +7,7 @@ Use it for any outbound call where a transient failure should not become your ou
 ## Install
 
 ```bash
-dotnet add package Wire
+dotnet add package abderrelmsd.Wire
 ```
 
 ## Quick start
